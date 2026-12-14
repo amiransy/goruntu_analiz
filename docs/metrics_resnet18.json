@@ -1,0 +1,45 @@
+{
+  "model": "resnet18",
+  "device": "cpu",
+  "epochs": 5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4481,
+      "val_accuracy": 0.851
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2293,
+      "val_accuracy": 0.862
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.149,
+      "val_accuracy": 0.847
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0982,
+      "val_accuracy": 0.877
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.072,
+      "val_accuracy": 0.88
+    }
+  ],
+  "test": {
+    "accuracy": 0.882,
+    "precision": 0.9569,
+    "recall": 0.8,
+    "f1": 0.8715,
+    "confusion": {
+      "tp": 400,
+      "fp": 18,
+      "tn": 482,
+      "fn": 100
+    },
+    "samples": 1000
+  }
+}

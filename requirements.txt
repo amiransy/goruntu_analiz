@@ -1,0 +1,8 @@
+opencv-contrib-python
+pillow
+piexif
+PySide6
+pytest
+ultralytics
+transformers
+datasets

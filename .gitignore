@@ -1,0 +1,19 @@
+# sanal ortam ve önbellekler
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# eğitim verisi ve eğitilmiş modeller (yeniden üretilebilir)
+data/
+models/*.pt
+models/*.onnx
+
+# kişisel test görüntüleri ve çıktılar (yalnızca kök klasör)
+/*.jpg
+/*.jpeg
+/*.png
+sonuc*.txt
+notlar.txt
+
+yolov8n.pt
